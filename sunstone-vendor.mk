@@ -947,7 +947,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.camera.isphal@1.1 \
     vendor.mediatek.hardware.camera.postproc@1.0 \
     vendor.mediatek.hardware.camera.security@1.0 \
-    vendor.mediatek.hardware.hdmi@1.0 \
     vendor.mediatek.hardware.hdmi@1.1 \
     vendor.mediatek.hardware.hdmi@1.2 \
     vendor.mediatek.hardware.hdmi@1.3 \
